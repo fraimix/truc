@@ -1,0 +1,48 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.FerdinandNdegbe_4200SSOQ_ProjFinal" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/rouge</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/rouge</item>
+        <item name="android:statusBarColor">@color/rouge_fonce</item>
+        <item name="android:navigationBarColor">@color/rouge_fonce</item>
+    </style>
+
+    <style name="Theme.FerdinandNdegbe_4200SSOQ_ProjFinal" parent="Base.Theme.FerdinandNdegbe_4200SSOQ_ProjFinal" />
+
+    <style name="ChampBlanc">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">28dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/white</item>
+        <item name="android:backgroundTint">@color/white</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BoutonBlanc" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="backgroundTint">@color/white</item>
+        <item name="android:textColor">@color/rouge</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <style name="BoutonRouge" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="backgroundTint">@color/bouton_rouge_fond</item>
+        <item name="android:textColor">@color/bouton_rouge_texte</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <style name="TitreRouge">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/rouge</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

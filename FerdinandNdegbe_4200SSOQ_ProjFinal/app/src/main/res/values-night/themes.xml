@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.FerdinandNdegbe_4200SSOQ_ProjFinal" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/rouge</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/rouge</item>
+        <item name="android:statusBarColor">@color/rouge_fonce</item>
+        <item name="android:navigationBarColor">@color/rouge_fonce</item>
+    </style>
+</resources>

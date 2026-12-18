@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Saveurs du Canada</string>
+  <string-array name="names">
+    <item>Queue de castor</item>
+    <item>Pommes de terre déjeuner</item>
+    <item>Tartelettes au beurre</item>
+    <item>Tourtière classique</item>
+    <item>Carrés aux dattes</item>
+    <item>Pouding aux raisins secs</item>
+    <item>Tarte à la crème et à la meringue</item>
+    <item>Ragoût de légumes à la crème</item>
+    <item>Biscuits fourrés à la confiture</item>
+    <item>Bouilli terre-neuvien</item>
+    <item>Fèves au lard à la mélasse</item>
+    <item>Viande fumée de Montréal</item>
+    <item>Barres Nanaïmo</item>
+    <item>Pâté chinois</item>
+    <item>Pouding chômeur</item>
+    <item>Poutine</item>
+    <item>Râpure acadienne</item>
+    <item>Tarte aux amélanches</item>
+    <item>Soupe aux pois cassés</item>
+    <item>Tarte au sucre</item>
+    <item>Timbits</item>
+    <item>Tourtière</item>
+  </string-array>
+  <string-array name="prices">
+    <item>7,99 $</item>
+    <item>6,99 $</item>
+    <item>4,99 $</item>
+    <item>16,99 $</item>
+    <item>4,49 $</item>
+    <item>6,99 $</item>
+    <item>7,49 $</item>
+    <item>12,99 $</item>
+    <item>4,99 $</item>
+    <item>19,99 $</item>
+    <item>8,99 $</item>
+    <item>18,99 $</item>
+    <item>5,49 $</item>
+    <item>14,99 $</item>
+    <item>7,99 $</item>
+    <item>12,99 $</item>
+    <item>16,49 $</item>
+    <item>7,99 $</item>
+    <item>8,49 $</item>
+    <item>6,99 $</item>
+    <item>4,49 $</item>
+    <item>15,99 $</item>
+  </string-array>
+  <string-array name="images">
+    <item>https://www.themealdb.com/images/media/meals/ryppsv1511815505.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/1550441882.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/wpputp1511812960.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/0sd7ac1764787957.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/u4scbo1764446514.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/kzi6p51764787198.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/6ht8141764786479.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/xihv0c1764447887.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/sktequ1764447186.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/z1tfnw1764443171.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/9tddhg1764443699.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/uttupv1511815050.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/vwuprt1511813703.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/yyrrxr1511816289.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/yqqqwu1511816912.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/uuyrrx1487327597.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/ruwpww1511817242.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/5xdrkw1764444472.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/xxtsvx1511814083.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/yrstur1511816601.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/txsupu1511815755.jpg</item>
+    <item>https://www.themealdb.com/images/media/meals/ytpstt1511814614.jpg</item>
+  </string-array>
+  <string name="question1">Quel type de plat préférez-vous ?</string>
+  <string name="Q1R1">Plats traditionnels</string>
+  <string name="Q1R2">Soupes et ragoûts</string>
+  <string name="Q1R3">Desserts</string>
+  <string name="question2">Quel budget prévoyez-vous pour un plat ?</string>
+  <string name="Q2R1">Moins de 10 $</string>
+  <string name="Q2R2">De 10 $ à 15 $</string>
+  <string name="Q2R3">Plus de 15 $</string>
+  <string name="question3">À quelle fréquence découvrez-vous de nouvelles spécialités canadiennes ?</string>
+  <string name="Q3R1">Chaque semaine</string>
+  <string name="Q3R2">Chaque mois</string>
+  <string name="Q3R3">Rarement</string>
+  <string name="question4">Quelle information vous aide le plus à choisir un plat ?</string>
+  <string name="Q4R1">La photo</string>
+  <string name="Q4R2">Le prix</string>
+  <string name="Q4R3">Le nom du plat</string>
+  <string name="connexion">CONNEXION</string>
+  <string name="inscription">INSCRIPTION</string>
+  <string name="creer_compte">CRÉER UN COMPTE</string>
+  <string name="nom_utilisateur">Nom d\'utilisateur</string>
+  <string name="mot_de_passe">Mot de passe</string>
+  <string name="courriel">Courriel</string>
+  <string name="menu">MENU</string>
+  <string name="catalogue">CATALOGUE DES PLATS</string>
+  <string name="galerie">GALERIE</string>
+  <string name="sondage">SONDAGE</string>
+  <string name="deconnexion">DÉCONNEXION</string>
+  <string name="titre_catalogue">Catalogue des plats</string>
+  <string name="titre_galerie">Galerie culinaire</string>
+  <string name="titre_sondage">Sondage culinaire</string>
+  <string name="precedent">Précédent</string>
+  <string name="suivant">Suivant</string>
+  <string name="merci">Merci d\'avoir répondu au sondage !</string>
+  <string name="champ_obligatoire">Ce champ est obligatoire</string>
+  <string name="erreur_nom">Au moins 8 caractères : lettres, chiffres, espaces et tirets</string>
+  <string name="erreur_mdp">8 à 14 caractères : lettres, chiffres, espaces, tirets, points, @ et $</string>
+  <string name="erreur_courriel">Format de courriel incorrect</string>
+  <string name="compte_introuvable">Compte introuvable</string>
+  <string name="mdp_incorrect">Mot de passe incorrect</string>
+  <string name="nom_existe">Ce nom d\'utilisateur est déjà utilisé</string>
+  <string name="compte_cree">Compte créé avec succès</string>
+</resources>
